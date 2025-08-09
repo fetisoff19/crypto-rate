@@ -1,0 +1,12 @@
+**/.idea
+**/.nx
+**/.angular
+**/.env
+**/.DS_Store
+**/dist
+**/files
+**/node_modules
+**/tmp
+
+**/tsconfig.tsbuildinfo
+openapi-*.yaml

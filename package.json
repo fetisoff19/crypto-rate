@@ -1,0 +1,15 @@
+{
+  "name": "crypto-rate",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": ">=21"
+  },
+  "scripts": {
+    "test": "pnpm --filter backend test && pnpm --filter frontend test",
+    "dev:backend": "pnpm --filter backend start:dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "migrate": "pnpm --filter backend migrate"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@crypto-rate/shared",
+  "version": "1.0.0",
+  "description": "shared types and constants",
+  "private": true,
+  "main": "src/index.ts",
+  "devDependencies": {
+  }
+}

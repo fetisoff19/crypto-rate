@@ -1,0 +1,1 @@
+export const QUERY_KEY_GET_PAIR = 'QUERY_KEY_GET_PAIR'

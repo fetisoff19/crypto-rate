@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["./**/*.ts"],
+  "compilerOptions": {
+    "baseUrl": "../../",
+    "outDir": "../../dist/libs/shared",
+    "noEmit": false
+  }
+}

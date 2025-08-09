@@ -1,0 +1,27 @@
+name: 'crypto-rate-frontend'
+
+services:
+  redis:
+    container_name: redis
+    restart: unless-stopped
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+    env_file:
+      - ../apps/backend/.env
+    volumes:
+      - ./tmp/redis-data:/data
+
+  postgres:
+    container_name: postgres
+    image: postgres:16
+    ports:
+      - "5432:5432"
+    env_file:
+      - ../apps/backend/.env
+    restart: unless-stopped
+    volumes:
+      - ./tmp/db-data:/var/lib/postgresql/data
+
+volumes:
+  tmp:
